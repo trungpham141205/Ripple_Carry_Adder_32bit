@@ -1,19 +1,21 @@
 <div align="center">
-  <h1>📡 32-bit Ripple-Carry Adder with UART</h1>
+  <h1>32-bit Ripple-Carry Adder with UART</h1>
   <p><strong>Parameterized arithmetic RTL connected to a serial FPGA demonstration interface</strong></p>
   <p>
-    <img src="https://img.shields.io/badge/HDL-Verilog-2563EB?style=for-the-badge" alt="Verilog" />
-    <img src="https://img.shields.io/badge/Interface-UART-F97316?style=for-the-badge" alt="UART interface" />
-    <img src="https://img.shields.io/badge/RTL%20Verification-1000%20Random%20Vectors-22C55E?style=for-the-badge" alt="1000 random RTL vectors" />
-    <img src="https://img.shields.io/badge/UART%20RX-Reverification%20Needed-EAB308?style=for-the-badge" alt="UART RX reverification needed" />
+    <img src="https://img.shields.io/badge/HDL-Verilog-2563EB?style=flat-square" alt="Verilog" />
+    <img src="https://img.shields.io/badge/Interface-UART-F97316?style=flat-square" alt="UART interface" />
+    <img src="https://img.shields.io/badge/RTL%20Verification-1000%20Random%20Vectors-22C55E?style=flat-square" alt="1000 random RTL vectors" />
+    <img src="https://img.shields.io/badge/UART%20RX-Reverification%20Needed-EAB308?style=flat-square" alt="UART RX reverification needed" />
   </p>
 </div>
 
 ---
 
+## Overview
+
 A parameterized ripple-carry adder plus a UART wrapper for running 32-bit additions on a Tang Nano 20K-class FPGA flow. The pure adder is combinational; the top-level protocol receives two little-endian operands and returns the sum and carry over UART.
 
-## Design status
+## Project snapshot
 
 | Item | Status |
 |---|---|
